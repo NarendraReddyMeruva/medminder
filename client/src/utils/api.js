@@ -1,4 +1,4 @@
-const API_URL = '/api';
+const API_URL = 'https://medminder-xbst.onrender.com/api';
 
 export const getAuthToken = () => localStorage.getItem('token');
 export const setAuthToken = (token) => localStorage.setItem('token', token);
